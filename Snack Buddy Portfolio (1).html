@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snack Buddy Portfolio</title>
+<meta name="claude:search" content="A developer portfolio page about Snack Buddy, a snack ordering web app. Visitors can search, filter and add snacks to a demo cart, and read how the full-stack project is built. Colorful design with snack pack illustrations.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#f6f4f1;--text:#1d1a17;--mute:#625b54;--line:#e4ded7;--brand:#b84a06;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#181512;--soft:#221e1a;--text:#f3eee8;--mute:#b8aea3;--line:#39322b;--brand:#f59651}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#181512;--soft:#221e1a;--text:#f3eee8;--mute:#b8aea3;--line:#39322b;--brand:#f59651}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 'DM Sans',sans-serif}
+h1,h2,h3{line-height:1.2;margin:0 0 .6rem;letter-spacing:-.02em}h1{font-size:clamp(2rem,6vw,3.4rem);max-width:18ch}h2{font-size:1.7rem}h3{font-size:1.05rem}
+.w{max-width:62rem;margin:auto;padding:3.5rem 1.25rem}section{border-top:1px solid var(--line)}
+nav{max-width:62rem;margin:auto;padding:1rem 1.25rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;border-bottom:1px solid var(--line)}
+nav a{color:var(--text);text-decoration:none;margin-right:1rem}header p,.m{color:var(--mute);max-width:60ch}
+a.b,button{display:inline-block;font:600 .9rem 'DM Sans',sans-serif;border:1px solid var(--line);border-radius:6px;padding:.5rem .9rem;background:var(--bg);color:var(--text);cursor:pointer;text-decoration:none}
+a.b.p,button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--bg)}
+input{width:100%;padding:.7rem .9rem;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem}
+.c{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:1.1rem}
+header{background:linear-gradient(120deg,#6d28d9,#be185d,#c2410c);color:#fff}header p{color:#fff}header .b.p{background:#fde047;border-color:#fde047;color:#1d1a17}
+nav{border-bottom:5px solid #db2777}
+.c,#work .grid>div{--t:#db2777;background:color-mix(in srgb,var(--t) 16%,var(--bg));border:0;border-top:6px solid var(--t);border-radius:14px;padding:1.1rem}
+.grid>:nth-child(6n+2){--t:#7c3aed}.grid>:nth-child(6n+3){--t:#0891b2}.grid>:nth-child(6n+4){--t:#16a34a}.grid>:nth-child(6n+5){--t:#d97706}.grid>:nth-child(6n){--t:#dc2626}
+#work h2{color:#8b5cf6}#demo h2{color:#db2777}#contact{background:linear-gradient(120deg,#0e7490,#6d28d9);color:#fff;border-radius:18px;margin-bottom:2rem}
+#cats button{border:2px solid #db2777}#cats button[aria-pressed="true"]{background:#6d28d9;border-color:#6d28d9;color:#fff}input{border:2px solid #7c3aed}
+.e{font-size:3rem}
+
+:root{--ink:#2a1245}
+header{background:linear-gradient(120deg,#ff5a36,#e8267a 55%,#6b2fd6)!important}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;max-width:60rem;margin:auto;padding:1rem 1.2rem 0}
+nav a{color:#fff;font-weight:600;text-decoration:none;margin-right:1rem}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2rem;align-items:center}
+header .b{background:#ffd23f;border-color:#ffd23f;color:var(--ink)}
+.win{background:#fff;color:var(--ink);border-radius:1rem;overflow:hidden;box-shadow:0 1.5rem 3rem #0005;transform:rotate(2deg)}
+.bar{background:#eee;padding:.4rem .8rem;font-size:.8rem}.shelf{display:flex;justify-content:space-around;padding:1.5rem .5rem;background:#fff3d6}
+.pack{width:5rem;height:7rem;margin:0 auto .6rem;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:2.4rem;border-radius:.4rem;background:var(--k);color:#fff;border-top:.5rem dotted #fff8;border-bottom:.5rem dotted #fff8;box-shadow:inset .6rem 0 .8rem #fff4,inset -.6rem 0 .8rem #0003,0 .6rem 1rem #0003}
+.pack small{font:600 .65rem Fredoka,sans-serif}
+.grid>.c{border-top:.4rem solid #ff5a36}.grid>.c:nth-child(3n+2){border-color:#14b8a6}.grid>.c:nth-child(3n){border-color:#6b2fd6}
+.band{background:#14746f;color:#fff}.band .c{color:var(--text)}
+footer{background:var(--ink);color:#fff}
+.c,.pack,.win,a.b,button,nav a{transition:transform .25s,box-shadow .25s,filter .25s}
+.c:hover{transform:translateY(-6px);box-shadow:0 .9rem 1.5rem #0003}
+.c:hover .pack,.shelf .pack:hover{transform:rotate(-6deg) scale(1.1)}
+.win:hover{transform:rotate(0) scale(1.03)}
+a.b:hover,button:hover{transform:translateY(-2px);filter:brightness(1.12);box-shadow:0 .4rem .8rem #0003}
+nav a:hover{transform:translateY(-2px);text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid #14b8a6;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><nav><strong>Soumya Korukoppula</strong><div><a href="#about">About</a><a href="#work">Case study</a><a href="#demo">Demo</a><a href="#contact">Contact</a></div></nav>
+<div class="w hero"><div><h1>Snack Buddy: snacks, a click away.</h1><p>A snack ordering web app project by Soumya Korukoppula, web developer.</p><a class="b" href="#demo">Try the demo</a></div>
+<div class="win" aria-hidden="true"><div class="bar">🔴 🟡 🟢 &nbsp;Snack Buddy</div><div class="shelf"><div class="pack" style="--k:#f59e0b">🥔<small>CHIPS</small></div><div class="pack" style="--k:#7c3f20">🍫<small>COCOA</small></div><div class="pack" style="--k:#ea580c">🥭<small>MANGO</small></div></div></div></div></header>
+<main>
+<section class="w" id="about"><h2>About the project</h2><p><strong>Problem:</strong> finding a favourite snack online should be quick on any screen.</p><p><strong>Solution:</strong> search, category filters and a simple cart in one friendly interface.</p></section>
+<section class="w" id="work"><h2>Snack Buddy case study</h2>
+<div class="grid">
+<div><h3>Problem</h3><p class="m">Finding a snack should be quick on any screen, with prices and the cart always clear.</p></div>
+<div><h3>Approach</h3><p class="m">Search and category filters narrow the menu. The cart updates totals instantly and is saved in the browser.</p></div>
+<div><h3>Current status</h3><p class="m">Built: home page, search, cart and products API. Planned: login, checkout, order tracking and admin dashboard.</p></div>
+</div>
+<h3 style="margin-top:2rem">Architecture</h3>
+<div class="grid">
+<div class="c"><h3>Frontend</h3>React and Tailwind CSS with reusable components.</div>
+<div class="c"><h3>Backend</h3>Node.js and Express serving a REST products API.</div>
+<div class="c"><h3>Database</h3>MongoDB with Mongoose and a sample data script.</div>
+</div></section>
+<section class="w" id="demo">
+<h2>Live demo</h2>
+<p>This demo runs in your browser with sample data. No orders or payments are made.</p>
+<input id="q" type="search" placeholder="Search snacks" aria-label="Search snacks">
+<div class="row" id="cats"></div>
+<div class="grid" id="list"></div>
+<div class="c" style="margin-top:1rem"><h3>Your cart</h3><div id="cart" aria-live="polite"></div></div>
+</section>
+<section class="w" id="contact"><h2>Contact</h2><p>Email: <a style="color:#ffd23f" href="mailto:soumyakorukoppula@gmail.com">soumyakorukoppula@gmail.com</a><br>GitHub: <a style="color:#ffd23f" href="https://github.com/soumya2819" target="_blank" rel="noopener">github.com/soumya2819</a><br>LinkedIn: <a style="color:#ffd23f" href="https://www.linkedin.com/in/soumya-korukoppula-51036b355/" target="_blank" rel="noopener">Soumya Korukoppula</a></p></section>
+</main>
+<script>
+const items=[['Masala Potato Chips','Chips',40,'🥔'],['Dark Chocolate Bar','Chocolates',120,'🍫'],['Butter Biscuits','Biscuits',35,'🧈'],['Choco Chip Cookies','Cookies',99,'🍪'],['Mango Cooler','Drinks',60,'🥭'],['Roasted Makhana','Healthy Snacks',149,'🌾'],['Salted Potato Chips','Chips',30,'🥔'],['Cheese Nachos','Chips',90,'🧀'],['Banana Chips','Chips',70,'🍌'],['Lemon Iced Tea','Drinks',50,'🍋'],['Cold Coffee','Drinks',80,'☕'],['Orange Juice','Drinks',65,'🍊'],
+['Peri Peri Chips','Chips',45,'🌶️'],['Cream and Onion Chips','Chips',45,'🧅'],
+['Milk Chocolate Bar','Chocolates',80,'🍫'],['Hazelnut Truffles','Chocolates',220,'🌰'],['Almond Chocolate','Chocolates',160,'🍬'],
+['Cream Biscuits','Biscuits',30,'🍪'],['Digestive Biscuits','Biscuits',55,'🌾'],['Cheese Crackers','Biscuits',65,'🧀'],
+['Oat Raisin Cookies','Cookies',110,'🍇'],['Coconut Cookies','Cookies',85,'🥥'],['Almond Cookies','Cookies',130,'🌰'],
+['Mixed Berry Juice','Drinks',75,'🍓'],['Coconut Water','Drinks',55,'🥥'],
+['Trail Mix','Healthy Snacks',199,'🥜'],['Granola Bar','Healthy Snacks',60,'🥣'],['Apple Crisps','Healthy Snacks',120,'🍎']];
+const kinds={Chips:'#d97706',Chocolates:'#7c3f20',Biscuits:'#dc2626',Cookies:'#9333ea',Drinks:'#0891b2','Healthy Snacks':'#15803d'};
+const $=id=>document.getElementById(id);let cat='All',cart={};
+try{cart=JSON.parse(localStorage.getItem('sb'))||{}}catch(e){}
+function btn(label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=fn;return b}
+function change(n,d){cart[n]=(cart[n]||0)+d;if(cart[n]<=0)delete cart[n];try{localStorage.setItem('sb',JSON.stringify(cart))}catch(e){}drawCart()}
+function draw(){
+ const q=$('q').value.trim().toLowerCase();
+ $('cats').replaceChildren(...['All',...new Set(items.map(i=>i[1]))].map(c=>{const b=btn(c,()=>{cat=c;draw()});b.setAttribute('aria-pressed',c===cat);return b}));
+ const found=items.filter(i=>(cat==='All'||i[1]===cat)&&i[0].toLowerCase().includes(q));
+ $('list').replaceChildren(...found.map(([n,c,p,e])=>{const d=document.createElement('div');d.className='c';d.innerHTML=`<div class="pack" style="--k:${kinds[c]}" aria-hidden="true">${e}<small>${c.split(' ')[0].toUpperCase()}</small></div><h3>${n}</h3><p>₹${p}</p>`;d.append(btn('Add to cart',()=>change(n,1)));return d}));
+ if(!found.length)$('list').textContent='No snacks match. Try another word or category.';
+}
+function drawCart(){
+ let total=0;const rows=[];
+ for(const [n,,p] of items){const k=cart[n];if(!k)continue;total+=k*p;const r=document.createElement('div');r.className='row';r.append(`${n} × ${k} = ₹${k*p}`,btn('+',()=>change(n,1)),btn('−',()=>change(n,-1)),btn('Remove',()=>change(n,-k)));rows.push(r)}
+ const t=document.createElement('strong');t.textContent=total?`Total: ₹${total}`:'Your cart is empty. Add a snack to begin.';
+ $('cart').replaceChildren(...rows,t);
+}
+$('q').oninput=draw;draw();drawCart();
+</script>
+</body></html>
